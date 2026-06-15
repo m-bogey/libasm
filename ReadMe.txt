@@ -15,6 +15,21 @@ RAX     	retour
 
 pour copier : mov [dest], [src]
 
-Il faut passer par un registre :
+Il faut passer par un registre, exemple:
 mov dl, [rsi + rax]
 mov [rdi + rax], dl
+
+
+COMMANDE:
+
+CMP <A>, <B> : comparaison de valeurs numeriques
+JMP <label>  : saut inconditionnel
+
+JE <label>   : effectue un saut si A = B
+JNE <label>  : effectue un saut si A != B
+
+JG <label>   : effectue un saut si A > B
+JL <label>   : effectue un saut si A < B
+
+JGE <label>  : effectue un saut si A >= B
+JLE <label>  : effectue un saut si A <= B
