@@ -33,3 +33,9 @@ JL <label>   : effectue un saut si A < B
 
 JGE <label>  : effectue un saut si A >= B
 JLE <label>  : effectue un saut si A <= B
+
+
+                -no-pie                wrt ..plt
+Qui ?            Linker                NASM
+Effet            Désactive PIE         Rend le code compatible PIE
+Adresses fixes ? Oui                   Non, reste ASLR
